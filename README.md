@@ -125,6 +125,26 @@ System Design      [██████░░░░░░░░░░░░░░
 
 ---
 
+## 🐍 Contribution Snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/surajkumarsingh179/surajkumarsingh179/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/surajkumarsingh179/surajkumarsingh179/output/github-snake.svg" />
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/surajkumarsingh179/surajkumarsingh179/output/github-snake-dark.svg" />
+  </picture>
+</div>
+
+## 🧊 3D Contributions
+
+<div align="center">
+  <img src="./profile-3d-contrib/profile-night-view.svg" alt="3D contributions" width="100%"/>
+</div>
+
+<sub>Snake by <a href="https://github.com/Platane/snk">Platane/snk</a> • 3D graph by <a href="https://github.com/yoshi389111/github-profile-3d-contrib">yoshi389111</a></sub>
+
+---
+
 ## 🤝 Let's Connect
 
 <div align="center">
