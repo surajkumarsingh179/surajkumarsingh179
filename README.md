@@ -5,7 +5,7 @@
 
 <!--🖼️RICK-->
 <p align="center">
-<img src="assets/suraj-intro.gif" width="600" alt="Suraj intro video">
+<img src="assets/suraj-intro.gif" height="240" width="370" alt="Suraj intro video">
 
 <!--📏LINE-->
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
