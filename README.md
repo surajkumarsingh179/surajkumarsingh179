@@ -385,7 +385,7 @@ Here you can play Connect4. Just click a number under the grid to move. It's <!-
       
 #
 <!--✏️WORDBOARD / 🌐WEBSITE: https://github.com/JessicaLim8/JessicaLim8 --> 
-<h2 align="center">
+<!-- <h2 align="center">
 Join the Word Cloud Board :cloud: :pencil2:
 
 ### :thought_balloon: <a href="https://github.com/trinib/word-cloud/issues/new?template=addword.md&title=wordcloud%7Cadd%7C%3CINSERT-WORD%3E"><b>Add your name</b></a> to see the word cloud update in real time :rocket:
@@ -395,8 +395,10 @@ Join the Word Cloud Board :cloud: :pencil2:
 <h3 align="center">
 📛Github Usernames📛 
 </br> 
-<img src="https://raw.githubusercontent.com/trinib/word-cloud/main/wordcloud/wordcloud.png" alt="WordCloud" width="100%">
-
+<img src="https://raw.githubusercontent.com/trinib/word-cloud/main/wordcloud/wordcloud.png" alt="WordCloud" width="100%"> -->
+<p align="center">
+<img src="assets/suraj-final.webp" width="260" alt="Suraj anime profile image">
+</p>
 <!--📏LINE-->
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
 <p align="center">
@@ -534,6 +536,6 @@ Here are some ideas to get you started:
 
 
 <!-- SURAJ FINAL IMAGE -->
-<p align="center">
+<!-- <p align="center">
 <img src="assets/suraj-final.webp" width="260" alt="Suraj anime profile image">
-</p>
+</p> -->
