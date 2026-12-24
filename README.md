@@ -30,8 +30,8 @@
 <img src="https://raw.githubusercontent.com/surajkumarsingh179/surajkumarsingh179/main/images/banner.svg"  width="600"> -->
 
 <!--🔳TERMINAL / 🌐WEBSITES: https://github.com/asciinema/asciinema & https://github.com/dstein64/gifcast -->
-<!-- <p align="center">
-<img src="https://raw.githubusercontent.com/surajkumarsingh179/surajkumarsingh179/main/images/terminal.gif" width="400" height="400"> -->
+ <p align="center">
+<!-- <img src="https://raw.githubusercontent.com/surajkumarsingh179/surajkumarsingh179/main/images/terminal.gif" width="400" height="400"> --> -->
 
 <!--📏LINE-->
 <p align="center">
