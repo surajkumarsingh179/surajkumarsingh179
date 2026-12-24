@@ -78,11 +78,11 @@
   <b>Suraj Kumar Singh</b><br>
   B.Tech Computer Science | Artificial Intelligence & Machine Learning | GLA University
 </p>
-<p align="center">
+<!-- <p align="center">
   <a href="https://github.com/surajkumarsingh179">GitHub</a> ·
   <a href="https://github.com/surajkumarsingh179/realstateAdminDashboardwork">BrokerCRM Source</a> ·
   <a href="https://realstate-admin-dashboardwork.vercel.app">BrokerCRM Live Demo</a>
-</p>
+</p> -->
 <p align="center">
   Building software, exploring AI/ML, and turning ideas into useful products.
 </p>
