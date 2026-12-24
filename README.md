@@ -1,29 +1,56 @@
 <!--💬GREETINGSTITLE / 🌐WEBSITE: https://github.com/denvercoder1/readme-typing-svg -->
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=40&color=%2379A500&height=67&duration=3000&center=true&lines=%F0%9F%85%B6%F0%9F%86%81%F0%9F%85%B4%F0%9F%85%B4%F0%9F%86%83%F0%9F%85%B8%F0%9F%85%BD%F0%9F%85%B6%F0%9F%86%82">
-<!-- <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=40&color=%2379A500&height=67&duration=3000&center=true&lines=%F0%9F%91%8B+I%27M+SURAJ+SINGH"> --><!--🖼️RICK-->
+<!-- <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=40&color=%2379A500&height=67&duration=3000&center=true&lines=%F0%9F%91%8B+I%27M+SURAJ+SINGH"> -->
+
+<!--🖼️RICK-->
 <p align="center">
-<img src="assets/suraj-intro.gif" height="240" width="370" alt="Suraj intro video"><!--📏LINE-->
-<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%"><!--🖼️ILOVEOPENSOURCE-->
-<img src="https://i.imgur.com/AZa5yxa.png" height="120" width="600"><!--🎵SPOTIFY / 🌐WEBSITE: https://github.com/kittinan/spotify-github-profile -->
+<img src="assets/suraj-intro.gif" height="240" width="370" alt="Suraj intro video">
+
+<!--📏LINE-->
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
+
+<!--🖼️ILOVEOPENSOURCE-->
+<img src="https://i.imgur.com/AZa5yxa.png" height="120" width="600">
+
+<!--🎵SPOTIFY / 🌐WEBSITE: https://github.com/kittinan/spotify-github-profile -->
 <p align="center">
-<a href="https://www.youtube.com/watch?v=vdB-8eLEW8g"><img src="https://raw.githubusercontent.com/trinib/spotify-github-profile/master/img/default.svg" height="130" width="300"></a><!--🦜PARROTSEMOJI / 🌐WEBSITE: https://github.com/seanprashad/slackmoji/ -->
+<a href="https://www.youtube.com/watch?v=vdB-8eLEW8g"><img src="https://raw.githubusercontent.com/trinib/spotify-github-profile/master/img/default.svg" height="130" width="300"></a>
+
+<!--🦜PARROTSEMOJI / 🌐WEBSITE: https://github.com/seanprashad/slackmoji/ -->
 <p align="center">
 <img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/parrots/parrot-trinidadandtobago.gif" height="50" width="50">
 <img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/parrots/parrot-trinidadandtobago.gif" height="50" width="50">
 <img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/parrots/parrot-trinidadandtobago.gif" height="50" width="50">
 <img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/parrots/parrot-trinidadandtobago.gif" height="50" width="50">
-<img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/parrots/parrot-trinidadandtobago.gif" height="50" width="50"><!--🖼️SVG BANNER / 🌐WEBSITE: https://github.com/Akshay090/svg-banners -->
+<img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/parrots/parrot-trinidadandtobago.gif" height="50" width="50">
+
+<!--🖼️SVG BANNER / 🌐WEBSITE: https://github.com/Akshay090/svg-banners -->
 <!-- <p align="center">
-<img src="https://raw.githubusercontent.com/surajsrox/surajsrox/main/images/banner.svg"  width="600"> --><!--🔳TERMINAL / 🌐WEBSITES: https://github.com/asciinema/asciinema & https://github.com/dstein64/gifcast -->
+<img src="https://raw.githubusercontent.com/surajkumarsingh179/surajkumarsingh179/main/images/banner.svg"  width="600"> -->
+
+<!--🔳TERMINAL / 🌐WEBSITES: https://github.com/asciinema/asciinema & https://github.com/dstein64/gifcast -->
  <p align="center">
-<!-- <img src="https://raw.githubusercontent.com/surajsrox/surajsrox/main/images/terminal.gif" width="400" height="400"> --> --><!--📏LINE-->
+<!-- <img src="https://raw.githubusercontent.com/surajkumarsingh179/surajkumarsingh179/main/images/terminal.gif" width="400" height="400"> --> -->
+
+<!--📏LINE-->
 <p align="center">
-<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%"><!--📰RSS / TAKE IMAGE FROM https://github.com/surajsrox/surajsrox/blob/main/images/marquee.svg TO YOUR REPO AND EDIT IT-->
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
+
+<!--📰RSS / TAKE IMAGE FROM https://github.com/surajkumarsingh179/surajkumarsingh179/blob/main/images/marquee.svg TO YOUR REPO AND EDIT IT-->
 <p align="center">
-<img src="https://raw.githubusercontent.com/surajsrox/surajsrox/main/images/marquee.svg"><!--🎨CAPSULE / 🌐WEBSITES: https://github.com/kyechan99/capsule-render -->
+<img src="https://raw.githubusercontent.com/surajkumarsingh179/surajkumarsingh179/main/images/marquee.svg">
+
+<!--🎨CAPSULE / 🌐WEBSITES: https://github.com/kyechan99/capsule-render -->
 <p align="center">
-<img src="https://capsule-render.vercel.app/api?type=shark&height=30&section=header&reversal=false&color=0:b579da,100:79da7f"><!--🤖ASCIIART / 🌐WEBSITES: https://asciiart.website/ & https://github.com/github/markup/issues/1440#issuecomment-803889380 --><div align="center">+@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @+
+<img src="https://capsule-render.vercel.app/api?type=shark&height=30&section=header&reversal=false&color=0:b579da,100:79da7f">
+
+<!--🤖ASCIIART / 🌐WEBSITES: https://asciiart.website/ & https://github.com/github/markup/issues/1440#issuecomment-803889380 -->
+
+<div align="center">
+  
+```diff
++@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @+
 @@       o o                                           @@
 @@       | |                                           @@
 @@      _L_L_                                          @@
@@ -42,202 +69,321 @@
 @@ _.-' _j L_ '-._                                     @@
 @@(___.'     '.___)                                    @@
 +@ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @ @+
-</div><!-- SURAj PROFILE DETAILS -->
+```
+  
+</div>
+  
+<!-- SURAj PROFILE DETAILS -->
 <p align="center">
   <b>Suraj Kumar Singh</b><br>
   B.Tech Computer Science | Artificial Intelligence & Machine Learning | GLA University
 </p>
 <!-- <p align="center">
-  <a href="https://github.com/surajsrox">GitHub</a> ·
-  <a href="https://github.com/surajsrox/realstateAdminDashboardwork">BrokerCRM Source</a> ·
+  <a href="https://github.com/surajkumarsingh179">GitHub</a> ·
+  <a href="https://github.com/surajkumarsingh179/realstateAdminDashboardwork">BrokerCRM Source</a> ·
   <a href="https://realstate-admin-dashboardwork.vercel.app">BrokerCRM Live Demo</a>
 </p> -->
 <p align="center">
   Building software, exploring AI/ML, and turning ideas into useful products.
-</p><!--🎨CAPSULE / 🌐WEBSITES: https://github.com/kyechan99/capsule-render -->
-<p align="center">
-<img src="https://capsule-render.vercel.app/api?type=shark&height=30&section=footer&reversal=false&color=0:b579da,100:79da7f"><!--💬🃏FUNFACT / 🌐https://github.com/siddharth2016/quote-readme#update-your-readme -->
-<p align="center"><b>FUN FACT EVERYDAY🤔 :</b>
-<!--STARTS_HERE_QUOTE_README-->
+</p>
 
+<!--🎨CAPSULE / 🌐WEBSITES: https://github.com/kyechan99/capsule-render -->
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=shark&height=30&section=footer&reversal=false&color=0:b579da,100:79da7f">
+
+<!--💬🃏FUNFACT / 🌐https://github.com/siddharth2016/quote-readme#update-your-readme -->
+<p align="center">
+
+<b>FUN FACT EVERYDAY🤔 :</b>
+<!--STARTS_HERE_QUOTE_README-->
 <i>❝Around 50% of all Wikipedia vandalism is caught by a single computer program with more than 90% accuracy.❞</i>
-<!--ENDS_HERE_QUOTE_README--><!--📰RSS / TAKE IMAGE FROM https://github.com/surajsrox/surajsrox/blob/main/images/marquee.svg TO YOUR REPO AND EDIT IT-->
+<!--ENDS_HERE_QUOTE_README-->
+
+<!--📰RSS / TAKE IMAGE FROM https://github.com/surajkumarsingh179/surajkumarsingh179/blob/main/images/marquee.svg TO YOUR REPO AND EDIT IT-->
 <p align="center">
-<img src="https://raw.githubusercontent.com/surajsrox/surajsrox/main/images/marquee2.svg"><!--📏LINE-->
-<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%"><!--📊💬STATTITLE / 🌐WEBSITE: https://textanim.com/ -->
+<img src="https://raw.githubusercontent.com/surajkumarsingh179/surajkumarsingh179/main/images/marquee2.svg">
+
+<!--📏LINE-->
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
+
+<!--📊💬STATTITLE / 🌐WEBSITE: https://textanim.com/ -->
 <p align="center">
-<img src="https://i.imgur.com/YCw47Dm.gif"><!--🖼️OCTOCAT-->
+<img src="https://i.imgur.com/YCw47Dm.gif">
+
+<!--🖼️OCTOCAT-->
 <p align="center">
-<img src="https://media.giphy.com/media/IP7sarl7C5lSFCw9rG/giphy.gif"  width="100px" height="100px"></p><!--🌯GITHUBWRAPPED / 🌐WEBSITE: https://github.com/neat-run/wrapped -->
+<img src="https://media.giphy.com/media/IP7sarl7C5lSFCw9rG/giphy.gif"  width="100px" height="100px"></p>
+
+<!--🌯GITHUBWRAPPED / 🌐WEBSITE: https://github.com/neat-run/wrapped -->
 <!--<p align="center"> -->
-<!--<a href="https://trinib.wrapped.run"><b>My GitHub Wrapped</b></a> --><!--🌯GITHUBTERMINALSTATS💻 / 🌐WEBSITE: https://github.com/yogeshwaran01/github-stats-terminal-style -->
+<!--<a href="https://trinib.wrapped.run"><b>My GitHub Wrapped</b></a> -->
+
+<!--🌯GITHUBTERMINALSTATS💻 / 🌐WEBSITE: https://github.com/yogeshwaran01/github-stats-terminal-style -->
 <p align="center">
-<!-- <img src="https://raw.githubusercontent.com/trinib/github-stats-terminal-style/master/github_stats.svg"> --><!--📊STATSGRAPH / 🌐WEBSITE: https://github.com/anuraghazra/github-readme-stats -->
+<!-- <img src="https://raw.githubusercontent.com/trinib/github-stats-terminal-style/master/github_stats.svg"> -->
+
+<!--📊STATSGRAPH / 🌐WEBSITE: https://github.com/anuraghazra/github-readme-stats -->
 <p align="center">
-<img src="https://github-readme-stats-trinibs-projects.vercel.app/api?username=surajsrox&show_icons=true&theme=merko&border_color=599200"><!--📊STREAKSTATSGRAPH / 🌐WEBSITE: https://github.com/denvercoder1/github-readme-streak-stats -->
-<img src="https://github-readme-streak-stats-trinibs-projects.vercel.app/?user=surajsrox&theme=merko&border=599200"><!--📙LANGUAGES / 🌐WEBSITE: https://github.com/anuraghazra/github-readme-stats -->
+<img src="https://github-readme-stats-trinibs-projects.vercel.app/api?username=surajkumarsingh179&show_icons=true&theme=merko&border_color=599200">
+
+<!--📊STREAKSTATSGRAPH / 🌐WEBSITE: https://github.com/denvercoder1/github-readme-streak-stats -->
+<img src="https://github-readme-streak-stats-trinibs-projects.vercel.app/?user=surajkumarsingh179&theme=merko&border=599200">
+
+<!--📙LANGUAGES / 🌐WEBSITE: https://github.com/anuraghazra/github-readme-stats -->
 <p align="center">
-<a href="https://github.com/surajsrox/realstateAdminDashboardwork"><img src="https://github-readme-stats-trinibs-projects.vercel.app/api/top-langs?username=surajsrox&theme=merko&layout=compact&border_color=599200&langs_count=6"><!--✨REPO / 🌐WEBSITE: https://github.com/anuraghazra/github-readme-stats -->
-<img src="https://github-readme-stats-trinibs-projects.vercel.app/api/pin/?username=surajsrox&repo=realstateAdminDashboardwork&theme=merko&border_color=599200"><!--🏆TROPHY / 🌐WEBSITE: https://github.com/ryo-ma/github-profile-trophy -->
+<a href="https://github.com/surajkumarsingh179/realstateAdminDashboardwork"><img src="https://github-readme-stats-trinibs-projects.vercel.app/api/top-langs?username=surajkumarsingh179&theme=merko&layout=compact&border_color=599200&langs_count=6">
+
+<!--✨REPO / 🌐WEBSITE: https://github.com/anuraghazra/github-readme-stats -->
+<img src="https://github-readme-stats-trinibs-projects.vercel.app/api/pin/?username=surajkumarsingh179&repo=realstateAdminDashboardwork&theme=merko&border_color=599200">
+
+<!--🏆TROPHY / 🌐WEBSITE: https://github.com/ryo-ma/github-profile-trophy -->
 <div align="center">
-<img src="https://github-profile-trophy-trinibs-projects.vercel.app/?username=surajsrox&theme=matrix&no-bg=true&no-frame=true&row=1&column=4&title=MultiLanguage,Commits,Followers,PullRequest">
- </div><div align="center">
-<img src="https://github-profile-trophy-trinibs-projects.vercel.app/?username=surajsrox&theme=matrix&no-bg=true&no-frame=true&row=1&column=4&title=Repositories,Issues,Organizations,Stars">
- </div><!--👨‍💻STACKOVERFLOW / 🌐WEBSITE: https://github.com/omidnikrah/github-readme-stackoverflow -->
+<img src="https://github-profile-trophy-trinibs-projects.vercel.app/?username=surajkumarsingh179&theme=matrix&no-bg=true&no-frame=true&row=1&column=4&title=MultiLanguage,Commits,Followers,PullRequest">
+ </div>
+
+<div align="center">
+<img src="https://github-profile-trophy-trinibs-projects.vercel.app/?username=surajkumarsingh179&theme=matrix&no-bg=true&no-frame=true&row=1&column=4&title=Repositories,Issues,Organizations,Stars">
+ </div>
+
+<!--👨‍💻STACKOVERFLOW / 🌐WEBSITE: https://github.com/omidnikrah/github-readme-stackoverflow -->
 <p align="center">
 <!-- <a href="https://stackoverflow.com/users/14602915/trinib?tab=profile"><img src="https://github-readme-stackoverflow-trinibs-projects.vercel.app/?userID=14602915&theme=dark">
    -->
 <!--📛BADGES / 🌐WEBSITE: https://github.com/DenverCoder1/custom-icon-badges && https://github.com/idealclover/GitHub-Star-Counter -->
 <p align="center">
-  <a href="https://github.com/surajsrox?tab=stars&sort=stargazers">
+  <a href="https://github.com/surajkumarsingh179?tab=stars&sort=stargazers">
     <img alt="total stars" title="Total stars on GitHub" src="https://custom-icon-badges.demolab.com/badge/dynamic/json?logo=star&color=55960c&labelColor=488207&label=Stars&style=for-the-badge&query=%24.stars&url=https://api.github-star-counter.workers.dev/user/trinib"/></a>
-<a href="https://github.com/surajsrox?tab=followers">
-    <img alt="followers" title="Follow me on Github" src="https://custom-icon-badges.herokuapp.com/github/followers/surajsrox?color=23960c&labelColor=188207&style=for-the-badge&logo=person-add&label=Followers&logoColor=white"/></a><!--👀VIEWS / 🌐WEBSITE: https://github.com/antonkomarev/github-profile-views-counter -->
+<a href="https://github.com/surajkumarsingh179?tab=followers">
+    <img alt="followers" title="Follow me on Github" src="https://custom-icon-badges.herokuapp.com/github/followers/surajkumarsingh179?color=23960c&labelColor=188207&style=for-the-badge&logo=person-add&label=Followers&logoColor=white"/></a>
+
+<!--👀VIEWS / 🌐WEBSITE: https://github.com/antonkomarev/github-profile-views-counter -->
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=surajsrox&color=0E9C47&style=for-the-badge"><!--📈ACTIVITYGRAPH / 🌐WEBSITE: https://github.com/Ashutosh00710/github-readme-activity-graph -->
-<img src="https://github-readme-activity-graph-trinibs-projects.vercel.app/graph?username=surajsrox&theme=react-dark&hide_border=true&color=00d668&line=00d668&point=8b007e" width="100%"><!--🐍💬SNAKETITLE / 🌐WEBSITE: https://textanim.com/ -->
+<img src="https://komarev.com/ghpvc/?username=surajkumarsingh179&color=0E9C47&style=for-the-badge">
+
+<!--📈ACTIVITYGRAPH / 🌐WEBSITE: https://github.com/Ashutosh00710/github-readme-activity-graph -->
+<img src="https://github-readme-activity-graph-trinibs-projects.vercel.app/graph?username=surajkumarsingh179&theme=react-dark&hide_border=true&color=00d668&line=00d668&point=8b007e" width="100%">
+
+<!--🐍💬SNAKETITLE / 🌐WEBSITE: https://textanim.com/ -->
 <p align="center">
-<img src="https://i.imgur.com/x1KbuCq.gif" width="500"><!--🐍📈SNAKEGRAPH / 🌐WEBSITE: https://github.com/Platane/snk & https://github.com/ironmaniiith/Github-profile-name-writer -->
-<img src="https://raw.githubusercontent.com/surajsrox/surajsrox/snake/github-snake-dark.svg" width="100%"><!--📉METRICS / 🌐WEBSITE: https://github.com/lowlighter/metrics -->
+<img src="https://i.imgur.com/x1KbuCq.gif" width="500">
+
+<!--🐍📈SNAKEGRAPH / 🌐WEBSITE: https://github.com/Platane/snk & https://github.com/ironmaniiith/Github-profile-name-writer -->
+<img src="https://raw.githubusercontent.com/surajkumarsingh179/surajkumarsingh179/snake/github-snake-dark.svg" width="100%">
+
+<!--📉METRICS / 🌐WEBSITE: https://github.com/lowlighter/metrics -->
 <h4 align="right">
 <details><summary><b>𝓟&nbsp;𝓡&nbsp;𝓞&nbsp;𝓕&nbsp;𝓘&nbsp;𝓛&nbsp;𝓔&nbsp;&nbsp; 𝓜&nbsp;𝓔&nbsp;𝓣&nbsp;𝓡&nbsp;𝓘&nbsp;𝓒&nbsp;𝓢<img src="https://media.giphy.com/media/mBYkXvLxkHZFmqBHIC/giphy.gif" width=50px height=40px></b></summary>
 <p>
 <p align="center">
-<img src="https://raw.githubusercontent.com/surajsrox/surajsrox/main/github-metrics.svg">
+<img src="https://raw.githubusercontent.com/surajkumarsingh179/surajkumarsingh179/main/github-metrics.svg">
 </p>
-</details><!--📏LINE-->
-<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%"><!--😂💬JOKETITLE / 🌐WEBSITE: https://textanim.com/ -->
+</details>
+
+<!--📏LINE-->
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
+
+<!--😂💬JOKETITLE / 🌐WEBSITE: https://textanim.com/ -->
 <p align="center">
-<img src="https://i.imgur.com/KwHw09D.gif" height="30" width="150"><!--🤣JOYEMOJI / 🌐WEBSITE: https://github.com/seanprashad/slackmoji/ -->
+<img src="https://i.imgur.com/KwHw09D.gif" height="30" width="150">
+
+<!--🤣JOYEMOJI / 🌐WEBSITE: https://github.com/seanprashad/slackmoji/ -->
 <p align="center">
-<img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-joy-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-joy-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-joy-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-joy-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-joy-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-joy-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-joy-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-joy-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-joy-gif.gif" width="30"><!--😂🃏JOKECARD / 🌐WEBSITE: https://github.com/ABSphreak/readme-jokes -->
+<img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-joy-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-joy-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-joy-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-joy-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-joy-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-joy-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-joy-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-joy-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-joy-gif.gif" width="30">
+
+<!--😂🃏JOKECARD / 🌐WEBSITE: https://github.com/ABSphreak/readme-jokes -->
 <p align="center">
-<img src="https://readme-jokes-trinibs-projects.vercel.app/api" alt="Jokes Card" width="400"><!--💬QUOTESTITLE / 🌐WEBSITE: https://textanim.com/ -->
+<img src="https://readme-jokes-trinibs-projects.vercel.app/api" alt="Jokes Card" width="400">
+
+<!--💬QUOTESTITLE / 🌐WEBSITE: https://textanim.com/ -->
 <p align="center">
-<img src="https://i.imgur.com/OFloXS3.gif" height="30" width="150"><!--🍷WINEEMOJI / 🌐WEBSITE: https://github.com/seanprashad/slackmoji/ -->
+<img src="https://i.imgur.com/OFloXS3.gif" height="30" width="150">
+
+<!--🍷WINEEMOJI / 🌐WEBSITE: https://github.com/seanprashad/slackmoji/ -->
 <p align="center">
-<img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-wine-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-wine-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-wine-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-wine-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-wine-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-wine-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-wine-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-wine-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-wine-gif.gif" width="30"><!--💬🃏QUOTESCARD / 🌐WEBSITE: https://github.com/PiyushSuthar/github-readme-quotes#Demo & https://github.com/cheehwatang/github-readme-daily-quotes & https://github.com/shravan20/github-readme-quotes -->
+<img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-wine-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-wine-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-wine-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-wine-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-wine-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-wine-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-wine-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-wine-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/blob/blob-wine-gif.gif" width="30">
+
+<!--💬🃏QUOTESCARD / 🌐WEBSITE: https://github.com/PiyushSuthar/github-readme-quotes#Demo & https://github.com/cheehwatang/github-readme-daily-quotes & https://github.com/shravan20/github-readme-quotes -->
 <p align="center">
 <img src="https://piyu-github-readme-quotes-trinibs-projects.vercel.app/api?theme=merko&border=true">
 <p align="center">
 <img src="https://github-readme-quotes-trinibs-projects.vercel.app/quote?theme=merko&layout=churchill&animation=grow_out_in&font=Architect">
 <p align="center">
-<img src="https://github-readme-daily-quotes-trinibs-projects.vercel.app/api?theme=merko&category=programming&border=true&border_color=bdf259&border_width=3&border_radius=40&font=new_rocker"><br><br><!--💬🃏MEMESTITLE / 🌐WEBSITE: https://textanim.com/ -->
+<img src="https://github-readme-daily-quotes-trinibs-projects.vercel.app/api?theme=merko&category=programming&border=true&border_color=bdf259&border_width=3&border_radius=40&font=new_rocker"><br><br>
+
+<!--💬🃏MEMESTITLE / 🌐WEBSITE: https://textanim.com/ -->
 <p align="center">
-<img src="https://i.imgur.com/vKOQi1L.gif" height="30" width="150"><!--😻CATEMOJI / 🌐WEBSITE: https://github.com/seanprashad/slackmoji/ -->
+<img src="https://i.imgur.com/vKOQi1L.gif" height="30" width="150">
+
+<!--😻CATEMOJI / 🌐WEBSITE: https://github.com/seanprashad/slackmoji/ -->
 <p align="center">
-<img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/llamas/llama-blood-tears-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/llamas/llama-blood-tears-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/llamas/llama-blood-tears-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/llamas/llama-blood-tears-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/llamas/llama-blood-tears-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/llamas/llama-blood-tears-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/llamas/llama-blood-tears-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/llamas/llama-blood-tears-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/llamas/llama-blood-tears-gif.gif" width="30"><!--🃏MEMEPHOTOS / 🌐WEBSITE: https://github.com/trinib/Subreddit-Memes -->
+<img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/llamas/llama-blood-tears-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/llamas/llama-blood-tears-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/llamas/llama-blood-tears-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/llamas/llama-blood-tears-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/llamas/llama-blood-tears-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/llamas/llama-blood-tears-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/llamas/llama-blood-tears-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/llamas/llama-blood-tears-gif.gif" width="30"><img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/llamas/llama-blood-tears-gif.gif" width="30">
+
+<!--🃏MEMEPHOTOS / 🌐WEBSITE: https://github.com/trinib/Subreddit-Memes -->
 <p align="center">
-<img src="https://subreddit-memes-trinibs-projects.vercel.app/api/meme" width="400px"/><!--📏LINE-->
-<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%"><!--💬FUNTITLE / 🌐WEBSITE: https://textanim.com/ -->
+<img src="https://subreddit-memes-trinibs-projects.vercel.app/api/meme" width="400px"/>
+
+<!--📏LINE-->
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
+
+<!--💬FUNTITLE / 🌐WEBSITE: https://textanim.com/ -->
 <p align="center">
-<img src="https://i.imgur.com/jdd2GPv.gif" height="37" width="250"><!--♟️CHESS / 🌐WEBSITE: https://github.com/marcizhu/readme-chess --> 
+<img src="https://i.imgur.com/jdd2GPv.gif" height="37" width="250">
+
+<!--♟️CHESS / 🌐WEBSITE: https://github.com/marcizhu/readme-chess --> 
  <h4 align="center">
 <table>
   <tr>
   </tr>
   <tr>
     <td><h5 align="center"><details>
-  <summary><h2><img src="https://media.giphy.com/media/9qCnMFHeiUVdVaTihl/giphy.gif" width="35px" height="35px">&nbsp;Chess Tournament&nbsp;<img src="https://media.giphy.com/media/9qCnMFHeiUVdVaTihl/giphy.gif" width="40px" height="40px"></h2></summary><p><h4 align="left">
-ANYONE can take a turn on the board
-<i>Make your move !!. It's <!-- BEGIN TURN -->black(solid)<!-- END TURN --> to play(instructions beneath)</i>
-<!-- BEGIN CHESS BOARD -->
-	A	B	C	D	E	F	G	H	
-8	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/black/king.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	8
-7	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/black/knight.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/black/pawn.png"" width=50px>"	7
-6	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/black/pawn.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/black/pawn.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/white/bishop.png"" width=50px>"	6
-5	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/white/queen.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	5
-4	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/black/pawn.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/black/rook.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	4
-3	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/white/pawn.png"" width=50px>"	3
-2	"<img src=""img/white/pawn.png"" width=50px>"	"<img src=""img/white/pawn.png"" width=50px>"	"<img src=""img/white/pawn.png"" width=50px>"	"<img src=""img/white/king.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/white/pawn.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	2
-1	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/white/rook.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/white/rook.png"" width=50px>"	1
-	A	B	C	D	E	F	G	H	
-<!-- END CHESS BOARD -->To move a piece to a postion
+  <summary><h2><img src="https://media.giphy.com/media/9qCnMFHeiUVdVaTihl/giphy.gif" width="35px" height="35px">&nbsp;Chess Tournament&nbsp;<img src="https://media.giphy.com/media/9qCnMFHeiUVdVaTihl/giphy.gif" width="40px" height="40px"></h2></summary><p>
 
-Choose one from the following table :
+<h4 align="left">
+
+ANYONE can take a turn on the board  
+<i>Make your move !!. It's <!-- BEGIN TURN -->black(solid)<!-- END TURN --> to play(instructions beneath)</i>
+
+<!-- BEGIN CHESS BOARD -->
+|   | A | B | C | D | E | F | G | H |   |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| **8** | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/black/king.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | **8** |
+| **7** | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/black/knight.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/black/pawn.png" width=50px> | **7** |
+| **6** | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/black/pawn.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/black/pawn.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/white/bishop.png" width=50px> | **6** |
+| **5** | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/white/queen.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | **5** |
+| **4** | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/black/pawn.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/black/rook.png" width=50px> | <img src="img/blank.png" width=50px> | **4** |
+| **3** | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/white/pawn.png" width=50px> | **3** |
+| **2** | <img src="img/white/pawn.png" width=50px> | <img src="img/white/pawn.png" width=50px> | <img src="img/white/pawn.png" width=50px> | <img src="img/white/king.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/white/pawn.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | **2** |
+| **1** | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/white/rook.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/white/rook.png" width=50px> | **1** |
+|   | **A** | **B** | **C** | **D** | **E** | **F** | **G** | **H** |   |
+<!-- END CHESS BOARD -->
+
+To move a piece to a postion
+ 
+**_Choose one from the following table_** :
 <!-- BEGIN MOVES LIST -->
-FROM	TO (Just click a link!)
-E4	E3
-E7	C8, D5, F5, G6, G8
-E8	D7, D8, F7
-F6	F5
-G4	F4, G1, G2, G3, G5, G6, G7, G8, H4
-<!-- END MOVES LIST -->Having fun? Ask a friend to play next move to get the next turn !
+|  FROM  | TO (Just click a link!) |
+| :----: | :---------------------- |
+| **E4** | [E3](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+E4+to+E3) |
+| **E7** | [C8](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+E7+to+C8), [D5](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+E7+to+D5), [F5](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+E7+to+F5), [G6](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+E7+to+G6), [G8](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+E7+to+G8) |
+| **E8** | [D7](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+E8+to+D7), [D8](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+E8+to+D8), [F7](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+E8+to+F7) |
+| **F6** | [F5](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+F6+to+F5) |
+| **G4** | [F4](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+G4+to+F4), [G1](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+G4+to+G1), [G2](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+G4+to+G2), [G3](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+G4+to+G3), [G5](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+G4+to+G5), [G6](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+G4+to+G6), [G7](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+G4+to+G7), [G8](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+G4+to+G8), [H4](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Chess%3A+Move+G4+to+H4) |
+<!-- END MOVES LIST -->
+
+Having fun? Ask a friend to play next move to get the next turn !
+
 <details>
   <summary>How it works</summary>
 When you click on a link it will submit a new issue with the desired move, create the issue and a GitHub action is triggered, which in turn runs a small python script that performs the specified movement, updates this README file and commits the changes.
-</details><details>
+</details>
+
+
+<details>
   <summary>Last 5 moves in this game</summary>
-<!-- BEGIN LAST MOVES -->Move	Author
-H2 to H3	@StackOverflowIsBetterThanAnyAI
-G8 to G4	@Odinwattez
-D1 to E1	@StackOverflowIsBetterThanAnyAI
-H8 to G8	@benFrnklnDuck
-E3 to H6	@StackOverflowIsBetterThanAnyAI
+<!-- BEGIN LAST MOVES -->
+
+| Move | Author |
+| :--: | :----- |
+| `H2` to `H3` | [ @StackOverflowIsBetterThanAnyAI](https://github.com/StackOverflowIsBetterThanAnyAI) |
+| `G8` to `G4` | [ @Odinwattez](https://github.com/Odinwattez) |
+| `D1` to `E1` | [ @StackOverflowIsBetterThanAnyAI](https://github.com/StackOverflowIsBetterThanAnyAI) |
+| `H8` to `G8` | [ @benFrnklnDuck](https://github.com/benFrnklnDuck) |
+| `E3` to `H6` | [ @StackOverflowIsBetterThanAnyAI](https://github.com/StackOverflowIsBetterThanAnyAI) |
+
 <!-- END LAST MOVES -->
-</details><details>
+</details>
+
+<details>
   <summary>Top 10 most moves across all games</summary>
-<!-- BEGIN TOP MOVES -->Total moves	User
-26	@trinib
-14	@JayantGoel001
-8	@viktoriussuwandi
-6	@StackOverflowIsBetterThanAnyAI
-5	@lulunac27a
-3	@Sabyasachi-Seal
-3	@harshendram
-2	@Basvdlouw
-2	@TomfromBerlin
-2	@SagXD
-<!-- END TOP MOVES --></details>
+<!-- BEGIN TOP MOVES -->
+
+| Total moves |  User  |
+| :---------: | :----- |
+| 26 | [@trinib](https://github.com/trinib) |
+| 14 | [@JayantGoel001](https://github.com/JayantGoel001) |
+| 8 | [@viktoriussuwandi](https://github.com/viktoriussuwandi) |
+| 6 | [@StackOverflowIsBetterThanAnyAI](https://github.com/StackOverflowIsBetterThanAnyAI) |
+| 5 | [@lulunac27a](https://github.com/lulunac27a) |
+| 3 | [@Sabyasachi-Seal](https://github.com/Sabyasachi-Seal) |
+| 3 | [@harshendram](https://github.com/harshendram) |
+| 2 | [@Basvdlouw](https://github.com/Basvdlouw) |
+| 2 | [@TomfromBerlin](https://github.com/TomfromBerlin) |
+| 2 | [@SagXD](https://github.com/SagXD) |
+
+<!-- END TOP MOVES -->
+
+</details>
 </details><h5 align="center">
   </tr>
- </table><!--CONNECTDOT🔴🟡 / 🌐WEBSITE: https://github.com/bloedboemmel/bloedboemmel --> 
+ </table>
+      
+<!--CONNECTDOT🔴🟡 / 🌐WEBSITE: https://github.com/bloedboemmel/bloedboemmel --> 
  <h4 align="center">
 <table>
   <tr>
   </tr>
   <tr>
     <td><h5 align="center"><details>
-  <summary><h2>&nbsp;&nbsp;<img src="https://media.giphy.com/media/L3LNfB3IXIUmySN67Z/giphy.gif" width="40px" height="40px">&nbsp;Connect 4 Dots&nbsp;<img src="https://media.giphy.com/media/Y0slbp1Hr4C8lUA5UG/giphy.gif" width="40px" height="40px">&nbsp;&nbsp;</h2></summary><p><h4 align="left">Here you can play Connect4. Just click a number under the grid to move. It's <!-- BEGIN TURN2 -->red<!-- END TURN2 --> turn.
+  <summary><h2>&nbsp;&nbsp;<img src="https://media.giphy.com/media/L3LNfB3IXIUmySN67Z/giphy.gif" width="40px" height="40px">&nbsp;Connect 4 Dots&nbsp;<img src="https://media.giphy.com/media/Y0slbp1Hr4C8lUA5UG/giphy.gif" width="40px" height="40px">&nbsp;&nbsp;</h2></summary><p>
+
+<h4 align="left">
+
+Here you can play Connect4. Just click a number under the grid to move. It's <!-- BEGIN TURN2 -->red<!-- END TURN2 --> turn.
+
 <!-- BEGIN CONNECT4 BOARD -->
-	1	2	3	4	5	6	7	
----	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	
----	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	
----	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	
----	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	
----	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/yellow.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	
----	"<img src=""img/red.png"" width=50px>"	"<img src=""img/red.png"" width=50px>"	"<img src=""img/blank.png"" width=50px>"	"<img src=""img/yellow.png"" width=50px>"	"<img src=""img/red.png"" width=50px>"	"<img src=""img/yellow.png"" width=50px>"	"<img src=""img/yellow.png"" width=50px>"	
-	1	2	3	4	5	6	7	
+|   | 1 | 2 | 3 | 4 | 5 | 6 | 7 |   |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+|---|<img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | |---|
+|---|<img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | |---|
+|---|<img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | |---|
+|---|<img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | |---|
+|---|<img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/yellow.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/blank.png" width=50px> | |---|
+|---|<img src="img/red.png" width=50px> | <img src="img/red.png" width=50px> | <img src="img/blank.png" width=50px> | <img src="img/yellow.png" width=50px> | <img src="img/red.png" width=50px> | <img src="img/yellow.png" width=50px> | <img src="img/yellow.png" width=50px> | |---|
+|   | [1](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Connect4%3A+Put+1) | [2](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Connect4%3A+Put+2) | [3](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Connect4%3A+Put+3) | [4](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Connect4%3A+Put+4) | [5](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Connect4%3A+Put+5) | [6](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Connect4%3A+Put+6) | [7](https://github.com/surajkumarsingh179/surajkumarsingh179/issues/new?body=Please+do+not+change+the+title.+Just+click+%22Submit+new+issue%22.+You+don%27t+need+to+do+anything+else+%3AD&title=Connect4%3A+Put+7) |   |
 <!-- END CONNECT4 BOARD -->
 <!-- BEGIN MOVES LIST2 -->
-<!-- END MOVES LIST2 --><details>
+<!-- END MOVES LIST2 -->
+
+<details>
   <summary>Last 5 moves in this game</summary>
-<!-- BEGIN LAST MOVES2 -->Move	Author
-4	@harshendram
-2	@StackOverflowIsBetterThanAnyAI
-5	@StackOverflowIsBetterThanAnyAI
-5	@StackOverflowIsBetterThanAnyAI
-6	@StackOverflowIsBetterThanAnyAI
+<!-- BEGIN LAST MOVES2 -->
+
+| Move | Author |
+| :--: | :----- |
+| `4` |  [ @harshendram](https://github.com/harshendram) | |
+| `2` |  [ @StackOverflowIsBetterThanAnyAI](https://github.com/StackOverflowIsBetterThanAnyAI) | |
+| `5` |  [ @StackOverflowIsBetterThanAnyAI](https://github.com/StackOverflowIsBetterThanAnyAI) | |
+| `5` |  [ @StackOverflowIsBetterThanAnyAI](https://github.com/StackOverflowIsBetterThanAnyAI) | |
+| `6` |  [ @StackOverflowIsBetterThanAnyAI](https://github.com/StackOverflowIsBetterThanAnyAI) | |
+
 <!-- END LAST MOVES2 -->
-</details><details>
+</details>
+
+<details>
   <summary>Top 10 most moves across all games</summary>
-<!-- BEGIN TOP MOVES2 -->Total moves	User
-35	@StackOverflowIsBetterThanAnyAI
-12	@trinib
-9	@viktoriussuwandi
-6	@lulunac27a
-5	@oxoovo
-4	@benzlokzik
-3	@jhoitenga
-2	@JayantGoel001
-2	@mauro-balades
-2	@Cophhy
+<!-- BEGIN TOP MOVES2 -->
+
+| Total moves |  User  |
+| :---------: | :----- |
+| 35 |  [@StackOverflowIsBetterThanAnyAI](https://github.com/StackOverflowIsBetterThanAnyAI) | |
+| 12 |  [@trinib](https://github.com/trinib) | |
+| 9 |  [@viktoriussuwandi](https://github.com/viktoriussuwandi) | |
+| 6 |  [@lulunac27a](https://github.com/lulunac27a) | |
+| 5 |  [@oxoovo](https://github.com/oxoovo) | |
+| 4 |  [@benzlokzik](https://github.com/benzlokzik) | |
+| 3 |  [@jhoitenga](https://github.com/jhoitenga) | |
+| 2 |  [@JayantGoel001](https://github.com/JayantGoel001) | |
+| 2 |  [@mauro-balades](https://github.com/mauro-balades) | |
+| 2 |  [@Cophhy](https://github.com/Cophhy) | |
+
 <!-- END TOP MOVES2 -->
 </details>
 </details>
 </details><h5 align="center">
   </tr>
  </table>
+      
+#
 <!--✏️WORDBOARD / 🌐WEBSITE: https://github.com/JessicaLim8/JessicaLim8 --> 
 <!-- <h2 align="center">
 Join the Word Cloud Board :cloud: :pencil2:
@@ -255,11 +401,17 @@ Join the Word Cloud Board :cloud: :pencil2:
 </p>
 <!--📏LINE-->
 <img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
-<p align="center"><!--🐱CAT-->
 <p align="center">
-<img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="100"><!--🤔INTERESTTITLE-->
+
+<!--🐱CAT-->
 <p align="center">
-<img src="https://i.imgur.com/ozEwbHs.gif"><!--🖼️🖼️INTERSTLOGOS-->
+<img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="100">
+
+<!--🤔INTERESTTITLE-->
+<p align="center">
+<img src="https://i.imgur.com/ozEwbHs.gif">
+
+<!--🖼️🖼️INTERSTLOGOS-->
 <p align="center">
 <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" width="60">
 <img src="https://www.vectorlogo.zone/logos/python/python-icon.svg" width="60">
@@ -271,41 +423,59 @@ Join the Word Cloud Board :cloud: :pencil2:
 <img src="https://www.vectorlogo.zone/logos/android/android-icon.svg" width="60">
 <img src="https://www.vectorlogo.zone/logos/microsoft/microsoft-icon.svg" width="60">
 <img src="https://www.vectorlogo.zone/logos/github/github-icon.svg" width="60">
-</h4><!--🖼️⭐🔱STARRED/FORK-->
-<h4 align="right"><table>
+</h4>
+
+<!--🖼️⭐🔱STARRED/FORK-->
+<h4 align="right">
+ 
+<table>
   <tr>
    <img src="https://c.tenor.com/SOVMSXmWB1kAAAAi/tony-star-jumping.gif" width="70">
    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
    <img src="https://c.tenor.com/XSbD902n1fwAAAAi/rennen-fast.gif" width="50">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   </tr>
   <tr>
-    <td><p align="center"><a href="https://github.com/surajsrox?tab=stars"><b>MY STARRED REPOS <br>AND TOPICS</b></a>
-    <td><p align="center"><a href="https://github.com/surajsrox/surajsrox/edit/main/README.md"><b>FORK PROFILE WITH <br>EASY EDITING</b></a>
+    <td><p align="center"><a href="https://github.com/surajkumarsingh179?tab=stars"><b>MY STARRED REPOS <br>AND TOPICS</b></a>
+    <td><p align="center"><a href="https://github.com/surajkumarsingh179/surajkumarsingh179/edit/main/README.md"><b>FORK PROFILE WITH <br>EASY EDITING</b></a>
   </tr>
- </table><!--📏LINE-->
+ </table>
+ 
+<!--📏LINE-->
 <p align="center">
-<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%"><!--🎨THEMEMODE / 🌐WEBSITE: https://fancytext.blogspot.com/ -->
+<img src="https://i.imgur.com/dBaSKWF.gif" height="20" width="100%">
+
+<!--🎨THEMEMODE / 🌐WEBSITE: https://fancytext.blogspot.com/ -->
 <h4 align="left">
-</h4>╔═  👀 𝕐 𝕆 𝕌 ℝ  𝕋 ℍ 𝔼 𝕄 𝔼  𝕄 𝕆 𝔻 𝔼 👀
+</h4>
+ 
+╔═&nbsp;&nbsp;👀 𝕐&nbsp;𝕆&nbsp;𝕌&nbsp;ℝ&nbsp;&nbsp;𝕋&nbsp;ℍ&nbsp;𝔼&nbsp;𝕄&nbsp;𝔼&nbsp;&nbsp;𝕄&nbsp;𝕆&nbsp;𝔻&nbsp;𝔼 👀
 <h4>
 <h4 align="left">  
-╚═════  𝐈𝐓'𝐒 𝐃𝐀𝐑𝐊⚫𝐁𝐑𝐈𝐆𝐇𝐓⚪ 𝐈𝐍 𝐇𝐄𝐑𝐄...
-<h4><!--🪳ROACH&🕷️SPIDER--> 
+ 
+╚═════ &nbsp;𝐈𝐓'𝐒 [𝐃𝐀𝐑𝐊⚫](https://github.com/settings/appearance#gh-dark-mode-only)[𝐁𝐑𝐈𝐆𝐇𝐓⚪](https://github.com/settings/appearance#gh-light-mode-only) 𝐈𝐍 𝐇𝐄𝐑𝐄...
+<h4>
+
+<!--🪳ROACH&🕷️SPIDER--> 
 <p align="left">
-<img src="https://media.giphy.com/media/2fC8cduAc35UIAxHDE/giphy.gif" width="150">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://c.tenor.com/3dgbcMt6Kx4AAAAi/spider-insect.gif" width="40"><!--🦶FOOTER--> 
-<img src="https://raw.githubusercontent.com/surajsrox/surajsrox/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%"><!--⚽️ACTIVITY / 🌐WEBSITE: https://github.com/Readme-Workflows/recent-activity -->
+<img src="https://media.giphy.com/media/2fC8cduAc35UIAxHDE/giphy.gif" width="150">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<img src="https://c.tenor.com/3dgbcMt6Kx4AAAAi/spider-insect.gif" width="40">
+ 
+<!--🦶FOOTER--> 
+<img src="https://raw.githubusercontent.com/surajkumarsingh179/surajkumarsingh179/82213791fa9ff58d3ca768ddd6de2489ec23ffca/images/footer.svg" width="100%">
+
+<!--⚽️ACTIVITY / 🌐WEBSITE: https://github.com/Readme-Workflows/recent-activity -->
 <!--RECENT_ACTIVITY:start-->
 <!--RECENT_ACTIVITY:end-->
 <p align="right">
 <!--RECENT_ACTIVITY:last_update-->
 <i>Last refresh</i> : <b>Wednesday, October 28th, 2026, 3:24:44 PM</b>
-<!--RECENT_ACTIVITY:last_update_end--><!--🤝CONTRIBUTOR IMAGE / 🌐WEBSITE: https://github.com/lacolaco/contributors-img --> 
+<!--RECENT_ACTIVITY:last_update_end-->
 
-
-<p align="center">
-<a href="https://github.com/surajsrox/surajsrox/graphs/contributors">
-<img src="https://contrib.rocks/image?repo=surajsrox/surajsrox&anon=true" />
+<!--🤝CONTRIBUTOR IMAGE / 🌐WEBSITE: https://github.com/lacolaco/contributors-img --> 
+<br><p align="center">
+<a href="https://github.com/surajkumarsingh179/surajkumarsingh179/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=surajkumarsingh179/surajkumarsingh179&anon=true" />
 </a>
+
 <!-- 
 
 𝐈𝐅 𝐘𝐎𝐔 𝐑𝐄𝐀𝐂𝐇𝐄𝐃 𝐇𝐄𝐑𝐄 (C O N G R A T S 🎉🎈🎊) 
@@ -347,8 +517,10 @@ https://github.com/wei/pull
 ╚═╝  ╚═╝╚══════╝╚═╝     ╚═╝╚═╝  ╚═══╝╚══════╝╚═════╝        ╚═════╝ ╚═╝   ╚═╝   ╚═╝  ╚═╝ ╚═════╝ ╚═════╝ 
 https://github.com/refined-github/refined-github
 
--->                                                                                                        <!--
-**surajsrox/surajsrox** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+-->                                                                                                        
+
+<!--
+**surajkumarsingh179/surajkumarsingh179** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
@@ -360,7 +532,10 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
---><!-- SURAJ FINAL IMAGE -->
+-->
+
+
+<!-- SURAJ FINAL IMAGE -->
 <!-- <p align="center">
 <img src="assets/suraj-final.webp" width="260" alt="Suraj anime profile image">
 </p> -->
