@@ -26,12 +26,12 @@
 <img src="https://github.com/seanprashad/slackmoji/blob/master/emoji/parrots/parrot-trinidadandtobago.gif" height="50" width="50">
 
 <!--🖼️SVG BANNER / 🌐WEBSITE: https://github.com/Akshay090/svg-banners -->
-<p align="center">
-<img src="https://raw.githubusercontent.com/surajkumarsingh179/surajkumarsingh179/main/images/banner.svg"  width="600">
+<!-- <p align="center">
+<img src="https://raw.githubusercontent.com/surajkumarsingh179/surajkumarsingh179/main/images/banner.svg"  width="600"> -->
 
 <!--🔳TERMINAL / 🌐WEBSITES: https://github.com/asciinema/asciinema & https://github.com/dstein64/gifcast -->
-<p align="center">
-<img src="https://raw.githubusercontent.com/surajkumarsingh179/surajkumarsingh179/main/images/terminal.gif" width="400" height="400">
+<!-- <p align="center">
+<img src="https://raw.githubusercontent.com/surajkumarsingh179/surajkumarsingh179/main/images/terminal.gif" width="400" height="400"> -->
 
 <!--📏LINE-->
 <p align="center">
@@ -120,7 +120,7 @@
 
 <!--🌯GITHUBTERMINALSTATS💻 / 🌐WEBSITE: https://github.com/yogeshwaran01/github-stats-terminal-style -->
 <p align="center">
-<img src="https://raw.githubusercontent.com/trinib/github-stats-terminal-style/master/github_stats.svg">
+<!-- <img src="https://raw.githubusercontent.com/trinib/github-stats-terminal-style/master/github_stats.svg"> -->
 
 <!--📊STATSGRAPH / 🌐WEBSITE: https://github.com/anuraghazra/github-readme-stats -->
 <p align="center">
@@ -147,8 +147,8 @@
 
 <!--👨‍💻STACKOVERFLOW / 🌐WEBSITE: https://github.com/omidnikrah/github-readme-stackoverflow -->
 <p align="center">
-<a href="https://stackoverflow.com/users/14602915/trinib?tab=profile"><img src="https://github-readme-stackoverflow-trinibs-projects.vercel.app/?userID=14602915&theme=dark">
-  
+<!-- <a href="https://stackoverflow.com/users/14602915/trinib?tab=profile"><img src="https://github-readme-stackoverflow-trinibs-projects.vercel.app/?userID=14602915&theme=dark">
+   -->
 <!--📛BADGES / 🌐WEBSITE: https://github.com/DenverCoder1/custom-icon-badges && https://github.com/idealclover/GitHub-Star-Counter -->
 <p align="center">
   <a href="https://github.com/surajkumarsingh179?tab=stars&sort=stargazers">
